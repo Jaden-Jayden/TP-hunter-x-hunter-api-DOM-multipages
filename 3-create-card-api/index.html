@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<link rel="stylesheet" href="./styles.css" />
+		<title>Hunter-X-Hunter</title>
+	</head>
+	<body>
+		<main class="app">
+			<section class="header">
+				<div class="header-title">
+					<h1 class="text-large">Hunter X Hunter</h1>
+				</div>
+			</section>
+			<section class="content">
+				<h2>Ajout d'une nouvelle carte</h2>
+				<form id="card-form" class="card-form" method="dialog">
+					<label class="form-label">
+						Name
+						<input
+							class="input outlined"
+							name="name"
+							type="text"
+							placeholder="Ruler's blade"
+							required
+						/>
+					</label>
+					<label class="form-label">
+						Number
+						<input class="input outlined" name="number" type="text" placeholder="001" required />
+					</label>
+					<label class="form-label">
+						Rank
+						<input class="input outlined" name="rank" type="text" placeholder="SS-1" required />
+					</label>
+					<label class="form-label">
+						Description
+						<textarea
+							class="input outlined"
+							name="description"
+							placeholder="Allow to dash and blade."
+							required
+						></textarea>
+					</label>
+					<label class="form-label">
+						Is Legendary
+						<input class="input outlined" name="islegendary" type="checkbox" />
+					</label>
+					<label class="form-label">
+						Image
+						<input class="input outlined" name="image" type="text" placeholder="000.png" required />
+					</label>
+					<div class="form-actions">
+						<button class="btn outlined bold white black-text" type="reset">Annuler</button>
+						<button class="btn red white-text bold" type="submit">Créer une carte</button>
+					</div>
+				</form>
+			</section>
+			<hr />
+			<section class="gallery"></section>
+		</main>
+		<script src="./app.js"></script>
+	</body>
+</html>
